@@ -1,0 +1,16 @@
+# Fichiers générés OCaml
+*.cmi
+*.cmo
+
+# Fichiers générés par ocamllex / ocamlyacc
+lexer.ml
+parser.ml
+parser.mli
+
+# Exécutable
+main
+
+# Fichiers temporaires
+*~
+*.swp
+.DS_Store
