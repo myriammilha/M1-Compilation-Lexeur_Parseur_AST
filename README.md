@@ -1,4 +1,4 @@
-# Projet 2 — Lexeur / Parseur / AST - Compilation M1
+# Projet — Lexeur / Parseur / AST (Ocaml) - Compilation M1
 
 Ce projet implémente un analyseur lexical et syntaxique en OCaml pour un petit langage d’expressions arithmétiques.
 Le parseur construit un **AST (Abstract Syntax Tree)** puis l’affiche.
