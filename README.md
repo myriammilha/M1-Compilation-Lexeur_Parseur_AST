@@ -21,9 +21,51 @@ Outils utilisés :
 
 ---
 
+## Compilation
+
+Compile le projet, génère le lexeur et le parseur, puis produit l’exécutable `main` : :
+
+```bash
+make
+```
+---
+
+## Exécution
+
+## Exemple
+
+Entrée (`input.txt`) :
+
+```txt
+(1 + 2) * 3
+```
+
+Commandes :
+
+```bash
+./main < input.txt
+```
+
+Sortie :
+
+```txt
+((1 + 2) * 3)
+```
+
+---
+
 ## Nettoyage
 
 Supprime tous les fichiers générés et l’exécutable :
 
 ```bash
 make clean
+```
+
+## Remarques
+
+Le parseur utilise des règles de priorité et d’associativité afin d’éviter les
+conflits `shift/reduce`.
+
+```
+
